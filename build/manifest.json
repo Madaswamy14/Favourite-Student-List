@@ -1,0 +1,9 @@
+{
+  "short_name": "StudentPortal",
+  "name": "Student Portal - Favourite Student List",
+  "icons": [],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#ffffff"
+}
